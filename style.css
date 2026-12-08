@@ -1,8 +1,5 @@
 
-/* =========================
-   PENGATURAN DASAR
-========================= */
-
+/* RESET */
 * {
     margin: 0;
     padding: 0;
@@ -11,488 +8,330 @@
 }
 
 body {
-    font-family: Georgia, serif;
-    background: #f8f6ef;
-    color: #343b2e;
+    font-family: 'Poppins', sans-serif;
+    background: #f7f5ef;
+    color: #29352b;
 }
 
-img {
-    display: block;
-    max-width: 100%;
+/* NAVBAR */
+header {
+    width: 100%;
+    background: #263a2d;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
-
-
-/* =========================
-   NAVBAR
-========================= */
 
 .navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 22px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 22px 8%;
-    background: #f8f6ef;
 }
 
-.logo h1 {
-    font-size: 24px;
-    letter-spacing: 2px;
-    color: #43553b;
-}
-
-.logo h1 span {
-    color: #a47d4d;
-}
-
-.logo small {
-    display: block;
-    margin-top: 5px;
-    font-size: 11px;
-    color: #88816f;
+.logo {
+    font-family: 'Playfair Display', serif;
+    color: #fff;
+    font-size: 27px;
     letter-spacing: 1px;
 }
 
-.navbar ul {
+.logo span,
+footer span {
+    color: #c7a875;
+}
+
+.nav-menu {
     display: flex;
     list-style: none;
-    gap: 30px;
+    gap: 32px;
 }
 
-.navbar a {
+.nav-menu a {
+    color: #eee9dc;
     text-decoration: none;
-    color: #454b3d;
-    font-size: 14px;
+    font-size: 13px;
+    transition: 0.3s;
 }
 
-.navbar a:hover {
-    color: #a47d4d;
+.nav-menu a:hover {
+    color: #d5b47a;
 }
 
-
-/* =========================
-   HERO
-========================= */
-
+/* HERO */
 .hero {
-    min-height: 540px;
+    min-height: 650px;
+    background:
+        linear-gradient(
+            rgba(15, 30, 22, 0.45),
+            rgba(15, 30, 22, 0.55)
+        ),
+        url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1800")
+        center/cover no-repeat;
 
     display: flex;
     align-items: center;
-
-    padding: 70px 10%;
-
-    background:
-    linear-gradient(
-        90deg,
-        rgba(27, 43, 30, 0.75),
-        rgba(27, 43, 30, 0.15)
-    ),
-    url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e");
-
-    background-size: cover;
-    background-position: center;
-
-    color: white;
+    padding: 80px 10%;
 }
 
 .hero-content {
-    max-width: 600px;
-}
-
-.overline {
-    font-size: 11px;
-    letter-spacing: 4px;
-    color: #e0c99e;
-}
-
-.hero h2 {
-    font-size: 49px;
-    line-height: 1.25;
-    margin: 25px 0;
-    font-weight: normal;
-}
-
-.hero p {
-    font-size: 15px;
-    line-height: 1.9;
-    color: #eeeae1;
-}
-
-.button {
-    display: inline-block;
-    margin-top: 30px;
-    padding: 13px 25px;
-
-    background: #657650;
     color: white;
-
-    text-decoration: none;
-    font-size: 14px;
-}
-
-.button:hover {
-    background: #485b39;
-}
-
-
-/* =========================
-   INTRODUCTION
-========================= */
-
-.introduction {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 65px;
-
-    padding: 90px 10%;
-}
-
-.intro-image img {
-    width: 100%;
-    height: 380px;
-    object-fit: cover;
-}
-
-.section-label {
-    color: #9a8054;
-    font-size: 11px;
-    letter-spacing: 3px;
-    font-weight: bold;
-}
-
-.intro-text h2 {
-    font-size: 37px;
-    font-weight: normal;
-    line-height: 1.3;
-    margin: 20px 0;
-}
-
-.intro-text p {
-    color: #777568;
-    font-size: 14px;
-    line-height: 1.9;
-    margin-bottom: 15px;
-}
-
-.text-link {
-    display: inline-block;
-    margin-top: 15px;
-    color: #63764d;
-    text-decoration: none;
-    border-bottom: 1px solid #63764d;
-    padding-bottom: 5px;
-}
-
-
-/* =========================
-   SUASANA PAGI
-========================= */
-
-.morning {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    background: #eae9dc;
-}
-
-.morning-image img {
-    width: 100%;
-    height: 440px;
-    object-fit: cover;
-}
-
-.morning-content {
-    padding: 70px 12%;
-    align-self: center;
-}
-
-.morning-content h2 {
-    font-size: 35px;
-    line-height: 1.3;
-    font-weight: normal;
-    margin: 22px 0;
-}
-
-.morning-content p {
-    color: #777568;
-    font-size: 14px;
-    line-height: 2;
-    margin-bottom: 15px;
-}
-
-
-/* =========================
-   SUASANA SORE
-========================= */
-
-.sunset {
-    min-height: 440px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    text-align: center;
-    padding: 60px 10%;
-
-    background:
-    linear-gradient(
-        rgba(45, 35, 27, 0.48),
-        rgba(45, 35, 27, 0.58)
-    ),
-    url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee");
-
-    background-size: cover;
-    background-position: center;
-
-    color: white;
-}
-
-.sunset-content {
     max-width: 650px;
 }
 
-.sunset-content .section-label {
-    color: #f0cf9d;
+.subtitle {
+    color: #a58b60;
+    letter-spacing: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 18px;
 }
 
-.sunset h2 {
-    font-size: 43px;
-    font-weight: normal;
-    margin: 23px 0;
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.2;
+    margin-bottom: 22px;
+    font-weight: 500;
 }
 
-.sunset p {
-    font-size: 15px;
-    line-height: 1.9;
-    color: #f1ece6;
-}
-
-.button-light {
-    display: inline-block;
-    margin-top: 25px;
-    padding: 13px 25px;
-
-    border: 1px solid white;
-    color: white;
-
-    text-decoration: none;
+.hero-text {
     font-size: 14px;
+    line-height: 2;
+    color: #eee9df;
+    margin-bottom: 35px;
 }
 
-.button-light:hover {
-    background: white;
-    color: #514333;
+.btn {
+    display: inline-block;
+    background: #c4a474;
+    color: #263a2d;
+    text-decoration: none;
+    padding: 14px 30px;
+    font-size: 13px;
+    transition: 0.3s;
 }
 
+.btn:hover {
+    background: #fff;
+    transform: translateY(-3px);
+}
 
-/* =========================
-   KEHIDUPAN DESA
-========================= */
+/* SECTION */
+.section {
+    padding: 100px 10%;
+}
 
-.village-life {
-    padding: 90px 10%;
+/* ABOUT */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 65px;
+}
+
+.about-image {
+    width: 50%;
+    min-height: 430px;
+    background:
+        url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1000")
+        center/cover no-repeat;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2,
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 37px;
+    line-height: 1.3;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.about-content p:not(.subtitle) {
+    color: #777b70;
+    font-size: 13px;
+    line-height: 2.1;
+    margin-bottom: 15px;
+}
+
+/* BEAUTY */
+.beauty {
+    background: #ecebe2;
 }
 
 .section-heading {
     text-align: center;
-    margin-bottom: 45px;
+    margin-bottom: 50px;
 }
 
 .section-heading h2 {
-    font-size: 34px;
-    font-weight: normal;
-    margin: 18px 0;
+    margin-bottom: 12px;
 }
 
-.section-heading p {
-    color: #777568;
-    font-size: 14px;
+.section-heading > p:last-child {
+    color: #777b70;
+    font-size: 13px;
 }
 
-.life-grid {
+.beauty-container {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 30px;
 }
 
-.life-item img {
-    width: 100%;
-    height: 230px;
-    object-fit: cover;
+.beauty-card {
+    height: 450px;
+    position: relative;
+    display: flex;
+    align-items: end;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+    transition: 0.4s;
 }
 
-.life-item h3 {
-    font-size: 21px;
-    font-weight: normal;
-    margin: 20px 0 12px;
+.morning {
+    background-image:
+        linear-gradient(transparent, rgba(15, 25, 18, 0.85)),
+        url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1000");
 }
 
-.life-item p {
-    color: #777568;
-    font-size: 14px;
-    line-height: 1.8;
+.evening {
+    background-image:
+        linear-gradient(transparent, rgba(30, 22, 18, 0.85)),
+        url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1000");
 }
 
-
-/* =========================
-   GALERI
-========================= */
-
-.gallery {
-    padding: 75px 10%;
-    background: #eeece2;
+.beauty-card:hover {
+    transform: translateY(-7px);
 }
 
-.gallery-grid {
+.card-content {
+    padding: 35px;
+    color: white;
+}
+
+.card-content span {
+    color: #e1c18c;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.card-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    margin: 12px 0;
+}
+
+.card-content p {
+    color: #eee;
+    font-size: 12px;
+    line-height: 2;
+}
+
+/* GALLERY */
+.gallery-container {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 18px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
 }
 
-.gallery-grid img {
+.gallery-container img {
     width: 100%;
     height: 260px;
     object-fit: cover;
-    transition: 0.3s;
+    transition: 0.4s;
 }
 
-.gallery-grid img:hover {
-    opacity: 0.85;
+.gallery-container img:hover {
+    transform: scale(1.03);
 }
 
-
-/* =========================
-   FOOTER
-========================= */
-
+/* FOOTER */
 footer {
-    background: #343e30;
-    color: #f5f1e8;
-    padding: 50px 10% 20px;
+    background: #263a2d;
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
 }
 
-.footer-content {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 30px;
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin-bottom: 12px;
 }
 
-.footer-content h2 {
-    font-size: 25px;
-    letter-spacing: 2px;
-    font-weight: normal;
-}
-
-.footer-content p {
-    color: #c7c7b9;
-    font-size: 13px;
-    margin-top: 12px;
-    line-height: 1.8;
-}
-
-.footer-nav {
-    display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
-}
-
-.footer-nav a {
-    color: #e4dfd3;
-    font-size: 13px;
-    text-decoration: none;
-}
-
-.footer-nav a:hover {
-    color: #d2b17b;
+footer p {
+    font-size: 12px;
+    color: #d5d6ce;
+    margin-bottom: 12px;
 }
 
 .copyright {
-    border-top: 1px solid #ffffff30;
-    margin-top: 35px;
-    padding-top: 20px;
-
-    color: #bcbfb2;
-    text-align: center;
-    font-size: 12px;
+    margin-top: 30px;
+    color: #aeb5aa;
 }
 
-
-/* =========================
-   RESPONSIVE
-========================= */
-
+/* RESPONSIVE */
 @media (max-width: 768px) {
 
     .navbar {
         flex-direction: column;
-        gap: 20px;
+        gap: 18px;
     }
 
-    .navbar ul {
+    .nav-menu {
+        gap: 15px;
         flex-wrap: wrap;
         justify-content: center;
-        gap: 15px;
     }
 
-    .hero h2 {
-        font-size: 37px;
+    .nav-menu a {
+        font-size: 11px;
     }
-
-    .introduction {
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
-
-    .morning {
-        grid-template-columns: 1fr;
-    }
-
-    .morning-content {
-        padding: 50px 8%;
-    }
-
-    .life-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .footer-content {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-}
-
-@media (max-width: 500px) {
 
     .hero {
-        min-height: 450px;
-        padding: 50px 7%;
+        min-height: 550px;
+        padding: 60px 7%;
     }
 
-    .hero h2 {
-        font-size: 31px;
+    .about {
+        flex-direction: column;
+        gap: 35px;
     }
 
-    .intro-text h2 {
+    .about-image {
+        width: 100%;
+        min-height: 300px;
+    }
+
+    .about-content h2,
+    .section-heading h2 {
         font-size: 30px;
     }
 
-    .life-grid,
-    .gallery-grid {
+    .beauty-container {
         grid-template-columns: 1fr;
     }
 
-    .sunset h2 {
-        font-size: 32px;
+    .beauty-card {
+        height: 380px;
     }
 
-    .village-life,
-    .gallery {
-        padding: 55px 7%;
+    .gallery-container {
+        grid-template-columns: 1fr;
     }
 
-    .footer-nav {
-        gap: 15px;
+    .gallery-container img {
+        height: 250px;
+    }
+
+    .section {
+        padding: 70px 7%;
     }
 }
