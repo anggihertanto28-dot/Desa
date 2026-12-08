@@ -4,275 +4,128 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Laras Desa | Pesona Pedesaan</title>
-
+    <title>Pesona Desa | Keindahan Pedesaan</title>
     <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <!-- NAVIGASI -->
-    <header class="navbar">
-        <div class="logo">
-            <h1>LARAS <span>DESA.</span></h1>
-            <small>Pesona Alam Pedesaan</small>
-        </div>
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Pesona<span>Desa.</span></h2>
 
-        <nav>
-            <ul>
+            <ul class="nav-menu">
                 <li><a href="#home">Beranda</a></li>
-                <li><a href="#pagi">Suasana Pagi</a></li>
-                <li><a href="#sore">Suasana Sore</a></li>
-                <li><a href="#tentang">Tentang Desa</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#keindahan">Keindahan</a></li>
+                <li><a href="#galeri">Galeri</a></li>
             </ul>
         </nav>
     </header>
 
-
-    <!-- HALAMAN UTAMA -->
+    <!-- HERO -->
     <section class="hero" id="home">
-
         <div class="hero-content">
-            <span class="overline">KEINDAHAN YANG TAK TERLUPAKAN</span>
-
-            <h2>
-                Ketenangan Alam<br>
-                Dalam Kehidupan Desa
-            </h2>
-
-            <p>
-                Menikmati keindahan alam, udara yang sejuk,
-                serta kehidupan masyarakat yang sederhana
-                dalam suasana pedesaan.
+            <p class="subtitle">KEINDAHAN ALAM INDONESIA</p>
+            <h1>Menikmati Kedamaian<br>di Tengah Pedesaan</h1>
+            <p class="hero-text">
+                Tempat di mana alam berbicara,
+                udara terasa sejuk, dan kehidupan
+                berjalan dengan penuh ketenangan.
             </p>
-
-            <a href="#tentang" class="button">
-                Mengenal Desa →
-            </a>
+            <a href="#tentang" class="btn">Jelajahi Desa</a>
         </div>
-
     </section>
 
+    <!-- TENTANG -->
+    <section class="about section" id="tentang">
+        <div class="about-image"></div>
 
-    <!-- INTRODUCTION -->
-    <section class="introduction" id="tentang">
-
-        <div class="intro-image">
-            <img
-            src="https://images.unsplash.com/photo-1500382017468-9049fed747ef"
-            alt="Pemandangan persawahan desa">
-        </div>
-
-        <div class="intro-text">
-
-            <span class="section-label">TENTANG PEDESAAN</span>
-
-            <h2>
-                Sebuah Kehidupan<br>
-                yang Sederhana
-            </h2>
+        <div class="about-content">
+            <p class="subtitle">TENTANG PEDESAAN</p>
+            <h2>Keindahan Sederhana yang Menenangkan</h2>
 
             <p>
                 Pedesaan merupakan tempat yang memiliki
                 keindahan alam serta kehidupan masyarakat
-                yang dekat dengan lingkungan sekitar.
+                yang sederhana dan penuh kebersamaan.
+                Hamparan sawah hijau, pepohonan rindang,
+                dan udara yang segar menjadikan desa
+                tempat yang nyaman untuk menikmati
+                ketenangan hidup.
             </p>
 
             <p>
-                Keramahan penduduk, budaya gotong royong,
-                dan suasana alam yang asri menjadikan desa
-                tempat yang penuh kehangatan.
+                Selain keindahan alamnya, desa juga
+                memiliki budaya dan tradisi yang
+                menjadi bagian penting dari kehidupan
+                masyarakat Indonesia.
             </p>
-
-            <a href="#pagi" class="text-link">
-                Jelajahi keindahannya →
-            </a>
-
         </div>
-
     </section>
 
-
-    <!-- SUASANA PAGI -->
-    <section class="morning" id="pagi">
-
-        <div class="morning-image">
-            <img
-            src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8"
-            alt="Pemandangan alam pagi berkabut">
-        </div>
-
-        <div class="morning-content">
-
-            <span class="section-label">01 — SUASANA PAGI</span>
-
-            <h2>Ketika Embun Menyapa Pagi</h2>
-
-            <p>
-                Cahaya matahari perlahan muncul dari balik
-                pegunungan. Kabut tipis menyelimuti
-                persawahan, sementara embun menghiasi
-                dedaunan yang masih basah.
-            </p>
-
-            <p>
-                Suasana pagi di desa memberikan ketenangan
-                yang sulit ditemukan di tengah keramaian kota.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- SUASANA SORE -->
-    <section class="sunset" id="sore">
-
-        <div class="sunset-content">
-
-            <span class="section-label">02 — SUASANA SORE</span>
-
-            <h2>Senja di Ujung Persawahan</h2>
-
-            <p>
-                Matahari perlahan tenggelam di balik
-                perbukitan. Langit berubah menjadi jingga,
-                menghadirkan pemandangan indah yang
-                menutup hari dengan penuh ketenangan.
-            </p>
-
-            <a href="#galeri" class="button-light">
-                Lihat Galeri →
-            </a>
-
-        </div>
-
-    </section>
-
-
-    <!-- KEHIDUPAN DESA -->
-    <section class="village-life">
-
+    <!-- KEINDAHAN PAGI DAN SORE -->
+    <section class="beauty section" id="keindahan">
         <div class="section-heading">
-
-            <span class="section-label">KEHIDUPAN MASYARAKAT</span>
-
-            <h2>Keistimewaan Kehidupan Desa</h2>
-
-            <p>
-                Kekayaan alam dan budaya yang menjadi
-                bagian dari kehidupan masyarakat.
-            </p>
-
+            <p class="subtitle">PESONA ALAM</p>
+            <h2>Dua Waktu, Satu Keindahan</h2>
+            <p>Setiap waktu memiliki cerita dan pesonanya sendiri.</p>
         </div>
 
-        <div class="life-grid">
+        <div class="beauty-container">
 
-            <div class="life-item">
-                <img
-                src="https://images.unsplash.com/photo-1499529112087-3cb3b73cec95"
-                alt="Pertanian">
-
-                <h3>Hasil Pertanian</h3>
-
-                <p>
-                    Pertanian menjadi salah satu sumber
-                    penghidupan masyarakat pedesaan.
-                </p>
+            <div class="beauty-card morning">
+                <div class="card-content">
+                    <span>06.00 AM</span>
+                    <h3>Sejuknya Pagi Hari</h3>
+                    <p>
+                        Kabut tipis menyelimuti persawahan,
+                        sementara sinar matahari perlahan
+                        menyinari keindahan desa.
+                    </p>
+                </div>
             </div>
 
-            <div class="life-item">
-                <img
-                src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e"
-                alt="Lingkungan alam">
-
-                <h3>Alam yang Asri</h3>
-
-                <p>
-                    Lingkungan hijau dan pepohonan
-                    memberikan suasana yang sejuk.
-                </p>
-            </div>
-
-            <div class="life-item">
-                <img
-                src="https://images.unsplash.com/photo-1511632765486-a01980e01a18"
-                alt="Kebersamaan masyarakat">
-
-                <h3>Gotong Royong</h3>
-
-                <p>
-                    Kebersamaan dan saling membantu
-                    menjadi nilai penting masyarakat desa.
-                </p>
+            <div class="beauty-card evening">
+                <div class="card-content">
+                    <span>05.30 PM</span>
+                    <h3>Hangatnya Senja</h3>
+                    <p>
+                        Langit berubah menjadi jingga,
+                        menghadirkan suasana damai
+                        di penghujung hari.
+                    </p>
+                </div>
             </div>
 
         </div>
-
     </section>
-
 
     <!-- GALERI -->
-    <section class="gallery" id="galeri">
-
+    <section class="gallery section" id="galeri">
         <div class="section-heading">
-
-            <span class="section-label">CATATAN PERJALANAN</span>
-
-            <h2>Potret Keindahan Desa</h2>
-
+            <p class="subtitle">GALERI DESA</p>
+            <h2>Potret Keindahan Alam</h2>
         </div>
 
-        <div class="gallery-grid">
-
-            <img
-            src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
-            alt="Pegunungan">
-
-            <img
-            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
-            alt="Pemandangan alam">
-
-            <img
-            src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8"
-            alt="Suasana pagi">
-
-            <img
-            src="https://images.unsplash.com/photo-1500382017468-9049fed747ef"
-            alt="Persawahan hijau">
-
+        <div class="gallery-container">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900" alt="Pemandangan persawahan">
+            
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900" alt="Pemandangan alam">
+            
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Pemandangan senja">
         </div>
-
     </section>
-
 
     <!-- FOOTER -->
     <footer>
-
-        <div class="footer-content">
-
-            <div>
-                <h2>LARAS DESA.</h2>
-
-                <p>
-                    Mengabadikan keindahan alam,
-                    budaya, dan kehidupan pedesaan.
-                </p>
-            </div>
-
-            <div class="footer-nav">
-                <a href="#home">Beranda</a>
-                <a href="#pagi">Pagi</a>
-                <a href="#sore">Sore</a>
-                <a href="#tentang">Tentang</a>
-            </div>
-
-        </div>
-
-        <div class="copyright">
-            © 2026 Laras Desa. Website Tugas Akhir HTML & CSS.
-        </div>
-
+        <h2>Pesona<span>Desa.</span></h2>
+        <p>Keindahan alam, ketenangan, dan kesederhanaan.</p>
+        <p class="copyright">
+            © 2026 Pesona Desa | Website Tugas Akhir HTML & CSS
+        </p>
     </footer>
 
 </body>
