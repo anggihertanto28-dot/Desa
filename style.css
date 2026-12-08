@@ -1,5 +1,8 @@
 
-/* RESET */
+/* ==========================
+   RESET DAN PENGATURAN DASAR
+========================== */
+
 * {
     margin: 0;
     padding: 0;
@@ -9,26 +12,30 @@
 }
 
 body {
-    background: #ffffff;
+    background: #fafaf6;
     color: #26352b;
 }
 
-/* NAVBAR */
+
+/* ==========================
+   NAVBAR
+========================== */
+
 .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 22px 8%;
-    background: white;
+    padding: 23px 8%;
+    background: #ffffff;
 }
 
 .logo {
-    color: #285c3d;
-    font-size: 27px;
+    font-size: 23px;
+    color: #315c40;
 }
 
 .logo span {
-    color: #b18b52;
+    color: #c29a60;
 }
 
 .navbar ul {
@@ -39,25 +46,36 @@ body {
 
 .navbar a {
     text-decoration: none;
-    color: #333;
+    color: #34463a;
     font-size: 14px;
     font-weight: bold;
+    transition: 0.3s;
 }
 
 .navbar a:hover {
-    color: #398653;
+    color: #c29a60;
 }
 
-/* HERO */
+
+/* ==========================
+   HERO / HALAMAN UTAMA
+========================== */
+
 .hero {
-    min-height: 480px;
+    min-height: 570px;
     display: flex;
     align-items: center;
-    padding: 60px 8%;
+    padding: 70px 8%;
+
     background:
-    linear-gradient(90deg, #142d20dd, #142d2055),
-    url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8")
-    center/cover;
+    linear-gradient(
+        90deg,
+        #182e23d9,
+        #182e2366
+    ),
+    url("desa-pagi.jpg")
+    center/cover no-repeat;
+
     color: white;
 }
 
@@ -66,16 +84,16 @@ body {
 }
 
 .label {
-    color: #d6b77a;
-    font-size: 12px;
+    color: #e5c58b;
     letter-spacing: 3px;
+    font-size: 12px;
     font-weight: bold;
 }
 
 .hero h2 {
-    font-size: 45px;
+    font-size: 48px;
     line-height: 1.2;
-    margin: 20px 0;
+    margin: 22px 0;
 }
 
 .hero p {
@@ -87,8 +105,8 @@ body {
 .btn {
     display: inline-block;
     margin-top: 25px;
-    padding: 13px 25px;
-    background: #398653;
+    padding: 14px 28px;
+    background: #c29a60;
     color: white;
     text-decoration: none;
     border-radius: 5px;
@@ -96,106 +114,178 @@ body {
 }
 
 .btn:hover {
-    background: #285c3d;
+    background: #a77c43;
 }
 
-/* CONTAINER */
-.container {
-    padding: 75px 8%;
-}
 
-.subtitle {
-    color: #398653;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 2px;
-}
+/* ==========================
+   SECTION UMUM
+========================== */
 
-/* TENTANG */
-.about {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 50px;
-}
-
-.about-image img {
-    width: 100%;
-    height: 350px;
-    object-fit: cover;
-    border-radius: 10px;
-}
-
-.about-content h2 {
-    font-size: 32px;
-    margin: 15px 0;
-}
-
-.about-content p {
-    color: #777;
-    line-height: 1.8;
-    margin-bottom: 12px;
-}
-
-/* POTENSI */
-.potensi {
-    background: #f2f7f2;
+.section {
+    padding: 80px 8%;
 }
 
 .heading {
     text-align: center;
-    margin-bottom: 40px;
+    margin-bottom: 45px;
+}
+
+.heading span {
+    color: #b18a51;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
 }
 
 .heading h2 {
     font-size: 32px;
-    margin: 12px 0;
+    margin: 14px 0;
 }
 
 .heading p {
     color: #777;
+    line-height: 1.8;
 }
 
-.potensi-grid {
+
+/* ==========================
+   SUASANA PAGI
+========================== */
+
+.morning {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.morning-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.morning-text h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #315c40;
+}
+
+.morning-text p {
+    color: #777;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: #315c40;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* ==========================
+   SUASANA SORE / SUNSET
+========================== */
+
+.sunset {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 8%;
+
+    background:
+    linear-gradient(
+        #271c2090,
+        #271c2070
+    ),
+    url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8")
+    center/cover no-repeat;
+
+    color: white;
+}
+
+.sunset-content {
+    max-width: 650px;
+}
+
+.sunset-content span {
+    color: #ffd69b;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.sunset h2 {
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.sunset p {
+    line-height: 1.8;
+    color: #f5eeee;
+}
+
+
+/* ==========================
+   TENTANG DESA
+========================== */
+
+.features {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
 }
 
-.card {
+.feature-card {
     background: white;
-    border-radius: 10px;
+    border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 5px 20px #0000000c;
     transition: 0.3s;
 }
 
-.card:hover {
+.feature-card:hover {
     transform: translateY(-7px);
 }
 
-.card img {
+.feature-card img {
     width: 100%;
     height: 220px;
     object-fit: cover;
 }
 
-.card-content {
+.feature-content {
     padding: 22px;
 }
 
-.card-content h3 {
+.feature-content h3 {
     margin-bottom: 12px;
-    color: #285c3d;
+    color: #315c40;
 }
 
-.card-content p {
+.feature-content p {
     color: #777;
     font-size: 14px;
     line-height: 1.7;
 }
 
-/* GALERI */
+
+/* ==========================
+   GALERI
+========================== */
+
+.gallery-section {
+    padding: 75px 8%;
+    background: #f0f2e9;
+}
+
 .gallery {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -204,7 +294,7 @@ body {
 
 .gallery img {
     width: 100%;
-    height: 250px;
+    height: 270px;
     object-fit: cover;
     border-radius: 10px;
     transition: 0.3s;
@@ -214,69 +304,86 @@ body {
     transform: scale(1.02);
 }
 
-/* BANNER */
+
+/* ==========================
+   BANNER
+========================== */
+
 .banner {
     text-align: center;
-    padding: 70px 8%;
-    background: #285c3d;
+    padding: 80px 8%;
+    background: #315c40;
     color: white;
+}
+
+.banner-content {
+    max-width: 700px;
+    margin: auto;
 }
 
 .banner h2 {
-    font-size: 30px;
-    margin-bottom: 15px;
+    font-size: 32px;
+    margin-bottom: 18px;
 }
 
 .banner p {
-    color: #dce9df;
     line-height: 1.8;
+    color: #dce9df;
 }
 
-/* FOOTER */
+
+/* ==========================
+   FOOTER
+========================== */
+
 footer {
-    background: #172a1e;
+    background: #203c2b;
     color: white;
     text-align: center;
-    padding: 45px 20px;
+    padding: 50px 20px;
 }
 
 footer h2 {
     margin-bottom: 15px;
 }
 
-footer span {
-    color: #d6b77a;
+footer h2 span {
+    color: #d6b47c;
 }
 
 footer p {
-    color: #c3d0c6;
+    color: #d0d9d1;
     font-size: 14px;
     line-height: 1.8;
 }
 
-.footer-links {
+.footer-menu {
     margin: 25px 0;
 }
 
-.footer-links a {
+.footer-menu a {
     color: white;
     text-decoration: none;
     margin: 0 12px;
     font-size: 14px;
 }
 
-.footer-links a:hover {
-    color: #d6b77a;
+.footer-menu a:hover {
+    color: #d6b47c;
 }
 
 .copyright {
-    border-top: 1px solid #ffffff22;
+    border-top: 1px solid #ffffff30;
     padding-top: 20px;
     margin-top: 20px;
     font-size: 12px;
 }
 
-/* RESPONSIVE */
+
+/* ==========================
+   RESPONSIVE TABLET
+========================== */
+
 @media (max-width: 768px) {
 
     .navbar {
@@ -285,41 +392,60 @@ footer p {
     }
 
     .navbar ul {
-        justify-content: center;
         flex-wrap: wrap;
+        justify-content: center;
         gap: 15px;
     }
 
     .hero h2 {
-        font-size: 34px;
+        font-size: 36px;
     }
 
-    .about {
+    .morning {
         grid-template-columns: 1fr;
     }
 
-    .potensi-grid {
+    .features {
         grid-template-columns: repeat(2, 1fr);
     }
+
 }
+
+
+/* ==========================
+   RESPONSIVE HP
+========================== */
 
 @media (max-width: 500px) {
 
-    .potensi-grid,
+    .features,
     .gallery {
         grid-template-columns: 1fr;
     }
 
     .hero h2 {
-        font-size: 29px;
+        font-size: 30px;
     }
 
-    .container {
-        padding: 50px 6%;
+    .sunset h2 {
+        font-size: 30px;
     }
 
-    .footer-links a {
+    .section {
+        padding: 55px 6%;
+    }
+
+    .gallery-section {
+        padding: 55px 6%;
+    }
+
+    .morning-image img {
+        height: 260px;
+    }
+
+    .footer-menu a {
         display: inline-block;
         margin: 8px;
     }
+
 }
