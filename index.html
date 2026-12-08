@@ -5,54 +5,87 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Desa Harmoni | Pesona Pedesaan</title>
+    <title>Laras Desa | Pesona Pedesaan</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- NAVBAR -->
-    <header>
-        <nav class="navbar">
+    <!-- NAVIGASI -->
+    <header class="navbar">
+        <div class="logo">
+            <h1>LARAS <span>DESA.</span></h1>
+            <small>Pesona Alam Pedesaan</small>
+        </div>
 
-            <h1 class="logo">
-                DESA<span>HARMONI.</span>
-            </h1>
-
+        <nav>
             <ul>
                 <li><a href="#home">Beranda</a></li>
                 <li><a href="#pagi">Suasana Pagi</a></li>
                 <li><a href="#sore">Suasana Sore</a></li>
                 <li><a href="#tentang">Tentang Desa</a></li>
-                <li><a href="#galeri">Galeri</a></li>
             </ul>
-
         </nav>
     </header>
 
 
-    <!-- HERO / BERANDA -->
+    <!-- HALAMAN UTAMA -->
     <section class="hero" id="home">
 
         <div class="hero-content">
-
-            <span class="label">
-                WELCOME TO OUR VILLAGE
-            </span>
+            <span class="overline">KEINDAHAN YANG TAK TERLUPAKAN</span>
 
             <h2>
-                Keindahan Desa
-                Dalam Setiap Waktu
+                Ketenangan Alam<br>
+                Dalam Kehidupan Desa
             </h2>
 
             <p>
-                Nikmati kesejukan pagi yang berembun
-                dan kehangatan senja di tengah
-                keindahan alam pedesaan.
+                Menikmati keindahan alam, udara yang sejuk,
+                serta kehidupan masyarakat yang sederhana
+                dalam suasana pedesaan.
             </p>
 
-            <a href="#pagi" class="btn">
-                Jelajahi Desa
+            <a href="#tentang" class="button">
+                Mengenal Desa →
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="introduction" id="tentang">
+
+        <div class="intro-image">
+            <img
+            src="https://images.unsplash.com/photo-1500382017468-9049fed747ef"
+            alt="Pemandangan persawahan desa">
+        </div>
+
+        <div class="intro-text">
+
+            <span class="section-label">TENTANG PEDESAAN</span>
+
+            <h2>
+                Sebuah Kehidupan<br>
+                yang Sederhana
+            </h2>
+
+            <p>
+                Pedesaan merupakan tempat yang memiliki
+                keindahan alam serta kehidupan masyarakat
+                yang dekat dengan lingkungan sekitar.
+            </p>
+
+            <p>
+                Keramahan penduduk, budaya gotong royong,
+                dan suasana alam yang asri menjadikan desa
+                tempat yang penuh kehangatan.
+            </p>
+
+            <a href="#pagi" class="text-link">
+                Jelajahi keindahannya →
             </a>
 
         </div>
@@ -61,79 +94,55 @@
 
 
     <!-- SUASANA PAGI -->
-    <section class="section" id="pagi">
+    <section class="morning" id="pagi">
 
-        <div class="heading">
-
-            <span>THE BEAUTY OF MORNING</span>
-
-            <h2>Pesona Pagi Hari</h2>
-
-            <p>
-                Menikmati suasana desa yang tenang
-                dengan udara segar dan kabut tipis.
-            </p>
-
+        <div class="morning-image">
+            <img
+            src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8"
+            alt="Pemandangan alam pagi berkabut">
         </div>
 
-        <div class="morning">
+        <div class="morning-content">
 
-            <div class="morning-image">
+            <span class="section-label">01 — SUASANA PAGI</span>
 
-                <img src="desa-pagi.jpg"
-                alt="Pemandangan desa berkabut di pagi hari">
+            <h2>Ketika Embun Menyapa Pagi</h2>
 
-            </div>
+            <p>
+                Cahaya matahari perlahan muncul dari balik
+                pegunungan. Kabut tipis menyelimuti
+                persawahan, sementara embun menghiasi
+                dedaunan yang masih basah.
+            </p>
 
-            <div class="morning-text">
-
-                <h3>Sejuknya Udara Pagi</h3>
-
-                <p>
-                    Pagi hari di desa memberikan suasana
-                    yang tenang dan menyegarkan.
-                    Embun terlihat di dedaunan,
-                    sementara kabut perlahan menghilang
-                    ketika matahari mulai menyinari alam.
-                </p>
-
-                <p>
-                    Suara burung dan aktivitas masyarakat
-                    menjadi bagian dari kehidupan
-                    pedesaan yang sederhana.
-                </p>
-
-                <a href="#sore" class="text-link">
-                    Lihat Suasana Sore →
-                </a>
-
-            </div>
+            <p>
+                Suasana pagi di desa memberikan ketenangan
+                yang sulit ditemukan di tengah keramaian kota.
+            </p>
 
         </div>
 
     </section>
 
 
-    <!-- SUASANA SORE / SUNSET -->
+    <!-- SUASANA SORE -->
     <section class="sunset" id="sore">
 
         <div class="sunset-content">
 
-            <span>THE BEAUTY OF SUNSET</span>
+            <span class="section-label">02 — SUASANA SORE</span>
 
-            <h2>
-                Hangatnya Senja
-                di Pedesaan
-            </h2>
+            <h2>Senja di Ujung Persawahan</h2>
 
             <p>
-                Langit jingga menghiasi cakrawala,
-                menciptakan pemandangan indah
-                di balik persawahan dan pegunungan.
+                Matahari perlahan tenggelam di balik
+                perbukitan. Langit berubah menjadi jingga,
+                menghadirkan pemandangan indah yang
+                menutup hari dengan penuh ketenangan.
             </p>
 
-            <a href="#tentang" class="btn">
-                Mengenal Desa
+            <a href="#galeri" class="button-light">
+                Lihat Galeri →
             </a>
 
         </div>
@@ -141,88 +150,61 @@
     </section>
 
 
-    <!-- TENTANG DESA -->
-    <section class="section" id="tentang">
+    <!-- KEHIDUPAN DESA -->
+    <section class="village-life">
 
-        <div class="heading">
+        <div class="section-heading">
 
-            <span>ABOUT OUR VILLAGE</span>
+            <span class="section-label">KEHIDUPAN MASYARAKAT</span>
 
-            <h2>Kehidupan Masyarakat Desa</h2>
+            <h2>Keistimewaan Kehidupan Desa</h2>
 
             <p>
-                Kesederhanaan, kebersamaan,
-                dan keindahan alam menjadi ciri khas desa.
+                Kekayaan alam dan budaya yang menjadi
+                bagian dari kehidupan masyarakat.
             </p>
 
         </div>
 
+        <div class="life-grid">
 
-        <div class="features">
-
-            <!-- KARTU 1 -->
-            <div class="feature-card">
-
+            <div class="life-item">
                 <img
                 src="https://images.unsplash.com/photo-1499529112087-3cb3b73cec95"
-                alt="Pertanian desa">
+                alt="Pertanian">
 
-                <div class="feature-content">
+                <h3>Hasil Pertanian</h3>
 
-                    <h3>Pertanian</h3>
-
-                    <p>
-                        Sawah dan perkebunan menjadi
-                        salah satu sumber penghidupan
-                        masyarakat desa.
-                    </p>
-
-                </div>
-
+                <p>
+                    Pertanian menjadi salah satu sumber
+                    penghidupan masyarakat pedesaan.
+                </p>
             </div>
 
-
-            <!-- KARTU 2 -->
-            <div class="feature-card">
-
+            <div class="life-item">
                 <img
                 src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e"
-                alt="Hutan hijau">
+                alt="Lingkungan alam">
 
-                <div class="feature-content">
+                <h3>Alam yang Asri</h3>
 
-                    <h3>Alam yang Asri</h3>
-
-                    <p>
-                        Pepohonan dan lingkungan hijau
-                        menciptakan suasana yang nyaman
-                        dan menyegarkan.
-                    </p>
-
-                </div>
-
+                <p>
+                    Lingkungan hijau dan pepohonan
+                    memberikan suasana yang sejuk.
+                </p>
             </div>
 
-
-            <!-- KARTU 3 -->
-            <div class="feature-card">
-
+            <div class="life-item">
                 <img
                 src="https://images.unsplash.com/photo-1511632765486-a01980e01a18"
                 alt="Kebersamaan masyarakat">
 
-                <div class="feature-content">
+                <h3>Gotong Royong</h3>
 
-                    <h3>Gotong Royong</h3>
-
-                    <p>
-                        Masyarakat saling membantu
-                        dan menjaga kebersamaan
-                        dalam kehidupan sehari-hari.
-                    </p>
-
-                </div>
-
+                <p>
+                    Kebersamaan dan saling membantu
+                    menjadi nilai penting masyarakat desa.
+                </p>
             </div>
 
         </div>
@@ -231,60 +213,33 @@
 
 
     <!-- GALERI -->
-    <section class="gallery-section" id="galeri">
+    <section class="gallery" id="galeri">
 
-        <div class="heading">
+        <div class="section-heading">
 
-            <span>OUR GALLERY</span>
+            <span class="section-label">CATATAN PERJALANAN</span>
 
-            <h2>Galeri Keindahan Alam</h2>
-
-            <p>
-                Berbagai pemandangan yang menggambarkan
-                keindahan kehidupan pedesaan.
-            </p>
+            <h2>Potret Keindahan Desa</h2>
 
         </div>
 
-
-        <div class="gallery">
-
-            <img
-            src="https://images.unsplash.com/photo-1500382017468-9049fed747ef"
-            alt="Hamparan persawahan">
-
-            <img
-            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
-            alt="Pemandangan alam">
+        <div class="gallery-grid">
 
             <img
             src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
             alt="Pegunungan">
 
             <img
-            src="https://images.unsplash.com/photo-1500534623283-312aade485b7"
-            alt="Pemandangan alam pedesaan">
+            src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+            alt="Pemandangan alam">
 
-        </div>
+            <img
+            src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8"
+            alt="Suasana pagi">
 
-    </section>
-
-
-    <!-- AJAKAN -->
-    <section class="banner">
-
-        <div class="banner-content">
-
-            <h2>
-                Desa yang Indah,
-                Alam yang Harus Dijaga
-            </h2>
-
-            <p>
-                Mari bersama menjaga lingkungan,
-                melestarikan budaya, dan menciptakan
-                kehidupan desa yang harmonis.
-            </p>
+            <img
+            src="https://images.unsplash.com/photo-1500382017468-9049fed747ef"
+            alt="Persawahan hijau">
 
         </div>
 
@@ -294,30 +249,29 @@
     <!-- FOOTER -->
     <footer>
 
-        <h2>
-            DESA<span>HARMONI.</span>
-        </h2>
+        <div class="footer-content">
 
-        <p>
-            Menjaga alam, melestarikan budaya,
-            dan menciptakan kehidupan desa
-            yang harmonis.
-        </p>
+            <div>
+                <h2>LARAS DESA.</h2>
 
-        <div class="footer-menu">
+                <p>
+                    Mengabadikan keindahan alam,
+                    budaya, dan kehidupan pedesaan.
+                </p>
+            </div>
 
-            <a href="#home">Beranda</a>
-            <a href="#pagi">Pagi</a>
-            <a href="#sore">Sore</a>
-            <a href="#tentang">Tentang</a>
-            <a href="#galeri">Galeri</a>
+            <div class="footer-nav">
+                <a href="#home">Beranda</a>
+                <a href="#pagi">Pagi</a>
+                <a href="#sore">Sore</a>
+                <a href="#tentang">Tentang</a>
+            </div>
 
         </div>
 
-        <p class="copyright">
-            © 2026 Desa Harmoni |
-            Tugas Akhir HTML & CSS
-        </p>
+        <div class="copyright">
+            © 2026 Laras Desa. Website Tugas Akhir HTML & CSS.
+        </div>
 
     </footer>
 
